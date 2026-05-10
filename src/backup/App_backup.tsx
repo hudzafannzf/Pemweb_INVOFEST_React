@@ -1,11 +1,11 @@
 import './App.css';
-import Header from './components/Header';
-import Collapse from "./components/Collapse";
-import SpeakerCard from "./components/SpeakerCard";
-import Infocard from './components/Infocard';
-import Eventcard from './components/Eventcard';
-import Competitioncard from './components/Competitioncard';
-import Redirect from './components/ui/Redirect';
+import Header from '../components/Header';
+import Collapse from "../components/Collapse";
+import SpeakerCard from "../components/SpeakerCard";
+import Infocard from '../components/Infocard';
+import Eventcard from '../components/Eventcard';
+import Competitioncard from '../components/Competitioncard';
+import Redirect from '../components/ui/Redirect';
 import { Camera, Home, Mic, Play, Trophy, User, Wrench } from 'lucide-react';
 
 

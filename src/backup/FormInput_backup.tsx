@@ -1,5 +1,5 @@
-import InputText from "./InputText";
-import LabelInput from "./LabelInput";
+import InputText from "../components/ui/InputText";
+import LabelInput from "../components/ui/LabelInput";
 
 interface FormInputProps {
     text: string;

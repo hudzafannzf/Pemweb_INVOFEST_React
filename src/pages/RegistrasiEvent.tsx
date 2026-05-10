@@ -19,34 +19,42 @@ export default function Registrasievent() {
     } = useForm({ resolver: zodResolver(schema) })
     return (
         <div>
-            <form onSubmit={handleSubmit(console.log())}>
+            <form onSubmit={handleSubmit((data) => console.log(data))}>
                 <Forminput
-                    text="nama"
+                    label="nama"
                     tipe="text"
                     name="nama"
                     register={register}
-                    error={errors.nama?.message} label={""} placeholder={""}                />
+                    error={errors.nama?.message}
+                    placeholder="Enter your name"
+                />
 
                 <Forminput
-                    text="alamat"
+                    label="alamat"
                     tipe="text"
                     name="alamat"
                     register={register}
-                    error={errors.alamat?.message} label={""} placeholder={""}                />
+                    error={errors.alamat?.message}
+                    placeholder="Enter your address"
+                />
 
                 <Forminput
-                    text="email"
+                    label="email"
                     tipe="text"
                     name="email"
                     register={register}
-                    error={errors.email?.message} label={""} placeholder={""}                />
+                    error={errors.email?.message}
+                    placeholder="Enter your email"
+                />
 
                 <Forminput
-                    text="Bio"
+                    label="Bio"
                     tipe="text"
                     name="Bio"
                     register={register}
-                    error={errors.Bio?.message} label={""} placeholder={""}                />
+                    error={errors.Bio?.message}
+                    placeholder="Enter your bio"
+                />
 
                 <div className="flex justify-center p-5">
                     <Button label="Registrasi" variant="primary" />
